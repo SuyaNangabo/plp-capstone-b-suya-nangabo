@@ -1,0 +1,9 @@
+# Raw generated data (recreate with: python data/generate_data.py)
+data/raw/
+
+# Clean SQLite database (recreated by notebooks/01_cleaning.ipynb)
+*.db
+
+# Python and Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
