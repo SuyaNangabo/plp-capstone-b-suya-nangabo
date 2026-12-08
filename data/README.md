@@ -65,7 +65,7 @@ This project follows the Kenya Data Protection Act 2019 and Section 3.23 of the 
 - **Removed (data minimisation):** `full_name` and `national_id` are dropped during cleaning because the analysis does not need them.
 - **Pseudonymised:** `phone` is replaced by `customer_key`, a salted SHA-256 hash (first 10 characters), using the method in Section 3.23. The same phone number always gets the same key, so users and transactions can still be joined, but the key cannot be turned back into a phone number.
 - **Secret salt:** the salt is created randomly each time notebook 01 runs. It is never printed, saved or uploaded, so nobody can re-create the keys from a list of phone numbers.
-- **Generalised:** exact age is replaced by an age band (18-24, 25-34, 35-44, 45-60).
+- **Generalised:** exact age is replaced by an age band (18-24, 25-34, 35-44, 45+).
 - **Not published:** the raw files are excluded from GitHub with `.gitignore` (`data/raw/`).
 
 **Why published outputs cannot identify individuals**
