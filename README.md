@@ -123,3 +123,4 @@ It has KPI scorecards (total value, transactions, average transaction), a monthl
 **Suya Nangabo**
 PLP Data Analytics Programme, Capstone Project (Track B: Fintech and Mobile Money)
 GitHub: [SuyaNangabo](https://github.com/SuyaNangabo)
+LinkedIn: https://www.linkedin.com/in/brenda-suya-nangabo-8b804a377
