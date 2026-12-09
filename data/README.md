@@ -69,7 +69,7 @@ This project follows the Kenya Data Protection Act 2019 and Section 3.23 of the 
 - **Not published:** the raw files are excluded from GitHub with `.gitignore` (`data/raw/`).
 
 **Why published outputs cannot identify individuals**
+- Every chart, dashboard, report and Excel summary shows only totals, averages or rates for groups of users. The only row-level output is five example rows in notebook 01, which show the cleaning result and contain no name, phone number, ID number, exact age or customer key.
 
-- Every chart, table, dashboard and Excel summary shows only totals, averages or rates for groups of users, never single users.
 - Any group with fewer than 5 users is suppressed, so small groups cannot point to one person.
 - No published file contains names, phone numbers, ID numbers, exact ages or customer keys.
